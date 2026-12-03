@@ -9,6 +9,7 @@ function onOpen() {
       .addItem('2️⃣ Tarik Header Pengeluaran (GI)', 'RawDump_goodIssue')
       .addItem('3️⃣ Tarik Rincian Penerimaan (GR Detail)', 'RawDump_GRDetail')
       .addItem('4️⃣ Tarik Rincian Pengeluaran (GI Detail)', 'RawDump_GIDetail')
+      .addItem('4️⃣ Tarik Rincian Penjualan (Sales Detail)', 'RawDump_SalesDetail')
       .addSeparator()
       .addItem('🧾 Tarik Biaya Harian', 'RawDump_DailyExpense')
       .addItem('💳 Tarik Cash/Bank', 'RawDump_ExpenseDetailCI')
@@ -71,6 +72,10 @@ function RawDump_SEMUA_TAB() {
       Logger.log("🌊 Gelombang 3: Menyedot Detail & Menyuntik Kasir...");
       RawDump_GRDetail();
       RawDump_GIDetail();
+
+      // 5. GELOMBANG KEEMPAT: Tab Detail (Suntik VLOOKUP In-Memory)
+      Logger.log("🌊 Gelombang 3: Menyedot Detail & Menyuntik Kasir...");
+      RawDump_SalesDetail();
 
       Logger.log("🎉 OPERASI SAPU JAGAT SELESAI TANPA CASUALTY!");
       Logger.log("=================================================");

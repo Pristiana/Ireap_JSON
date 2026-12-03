@@ -21,8 +21,8 @@ var STORE_ID_MAP = {
 // - Kalau ada kasus khusus (SO telat kayak Oktober): ISI string tanggalnya.
 // - Kalau mau FULL AUTO 1 BULAN PENUH (November dst): KOSONGKAN jadi ""!
 
-var MANUAL_START_DATE = "2026/10/03"; // Kosongkan "" untuk Full Auto M-1
-var MANUAL_END_DATE   = "2026/10/31"; // Kosongkan "" untuk Full Auto M-1
+var MANUAL_START_DATE = "2026/11/01"; // Kosongkan "" untuk Full Auto M-1
+var MANUAL_END_DATE   = "2026/11/01"; // Kosongkan "" untuk Full Auto M-1
 
 // Mesin hitung tanggal otomatis bulan lalu (M-1)
 function getAutoMonthRange() {
