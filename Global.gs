@@ -1,11 +1,8 @@
 // ====================================================================
 // ⚙️ 1. GLOBAL VARIABLE KONTROL PUSAT (SMART AUTO-PILOT)
 // ====================================================================
-
-// 🏬 PILIHAN TOKO
 var PILIH_TOKO = "ALL";
 
-// 🗺️ KAMUS ID TOKO RESMI iREAP POS (Cukup 1 kali deklarasi!)
 var STORE_ID_MAP = {
   "ALL": "",
   "Emba Sembako & Sayur": "78191",
@@ -17,10 +14,6 @@ var STORE_ID_MAP = {
 // ====================================================================
 // 📅 2. SMART AUTO-DATE DETECTOR (TAB CONFIG -> MANUAL -> AUTO M-1)
 // ====================================================================
-// 💡 URUTAN PRIORITAS TANGGAL:
-// 1. Tab 'Config' sel B2 (START_DATE) & B3 (END_DATE) -> Prioritas Utama!
-// 2. Variabel MANUAL_* di bawah -> Dipakai kalau Config kosong
-// 3. Full Auto Bulan Lalu (M-1) -> Dipakai kalau Config & Manual kosong
 var MANUAL_START_DATE = "";
 var MANUAL_END_DATE   = "";
 
@@ -65,7 +58,6 @@ function getAutoMonthRange() {
   };
 }
 
-// 🎯 TANGGAL FINAL YANG DIGUNAKAN SEMUA API SCRAPER
 var cfgRange   = bacaTanggalTabConfig_();
 var autoRange  = getAutoMonthRange();
 
